@@ -4,6 +4,8 @@
 
 [Read the paper (43 pages)](smale-pugh.pdf) · [Supplement (5 pages)](supplement.pdf) · [Complete reproducibility package](smale-pugh-complete.zip)
 
+**Published preprint:** [Zenodo DOI 10.5281/zenodo.25700145](https://doi.org/10.5281/zenodo.25700145) · [Hexagon 2612.09712v1](https://hexagonmath.org/2612.09712v1).
+
 ## The problem and why it matters
 
 The polynomial Smale–Pugh problem asks how many isolated real closed solutions of a scalar nonautonomous Abel equation are possible when the time coefficients have bounded polynomial degree:

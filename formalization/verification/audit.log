@@ -1,0 +1,14 @@
+Frozen 90, final files 676, unchanged proof modules since 009 114
+Six import additions and six proof replacements reconstruct the baseline exactly.
+Module replay records 576 plus Solution. Solution hash 96a0b391d263f2a908cda16753234ef676aa9bf4d761f038221bb7195b1eca29
+Challenge 4473 imports including itself, Solution 5228 including itself.
+Identical raw types for 6 targets. Types and values of 66 shared declarations agree after local name normalization.
+Solution has only the 3 permitted axioms at every root. Only the independent Challenge uses placeholders.
+Proof modules 576, modules contributing to root closures 570
+8328 module entries (6477 theorems), 8305 distinct names (6454 theorems).
+Direct support by historical role {'B': 67, 'E': 3, 'X': 2}
+Only Corollary 1.2 reaches PlanarUniformity. Both growth proofs use the proved short_formula.
+No principal root uses ComplexAgreement or any other principal root.
+Six matching replay records. LeanChecker, Con-Ron --verified and NanoDa returned 0 for each.
+All six export files matched recorded sizes and SHA-256 hashes.
+PASS. Offline evidence and integrity check. No new kernel replay was run by this script.

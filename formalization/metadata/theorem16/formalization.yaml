@@ -1,0 +1,68 @@
+version: v0.4
+project:
+  name: Bounds and growth for closed solutions of polynomial Abel equations
+  description: Six frozen principal statements of the 43-page polynomial Abel paper,
+    including plane comparison, conditional uniform finiteness, superpolynomial growth,
+    two scales, and local sharp cubic results.
+  authors:
+  - Haibo Lu
+  responsible_maintainers:
+  - Haibo Lu
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.DS
+  - math.CA
+  msc2020:
+  - 34C25
+  - 34C07
+  - 34A34
+  - 37C27
+sources:
+- title: Bounds and growth for closed solutions of polynomial Abel equations
+  authors:
+  - Haibo Lu
+  type: paper
+  relationship: formalizes
+  license: CC-BY-4.0
+  location: https://github.com/h-lu/smale-pugh-polynomial-abel-growth/blob/53dcf3bc4f40ef52f41d8606d11fa5ff60eeab19/smale-pugh.pdf
+  note: 43-page main paper; six principal statements Theorems 1.1, 1.3–1.6 and conditional
+    Corollary 1.2.
+status:
+  scope: Six frozen principal statements proved locally, 72 of 198 supporting interfaces
+    individually proved; 126 interfaces are not claimed proved. Corollary 1.2 explicitly
+    assumes planar uniform finiteness (P).
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+  notes: Proof-side status; Challenge.lean contains six intentional comparison placeholders.
+    Official protected verification pending.
+  main_results:
+  - declaration: SmalePugh.theorem16
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparators/theorem16.json
+automation:
+  methods:
+  - method: agent
+    framework: OpenAI Codex
+    models:
+    - GPT-6.3 Astra
+    tool_setup: Lean 4.36.0, pinned Mathlib; local LeanChecker, Con-Ron and NanoDa.
+  notes: AI-assisted independent statement alignment, proof development and local
+    export replays.
+alignment:
+  namespace: SmalePugh
+  statements:
+  - source: Theorem 1.6
+    lean: SmalePugh.theorem16
+    module: Solution
+    status: proved
+review:
+  status: Six local frozen principal theorem verifications complete; official protected
+    verification pending.
+  notes: All six types match exactly and all six full local exports passed LeanChecker,
+    Con-Ron and NanoDa, using the three standard axioms.

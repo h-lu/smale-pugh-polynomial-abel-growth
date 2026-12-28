@@ -1,0 +1,16 @@
+Frozen 90, final files 676, unchanged proof modules since 009 114
+Six import additions and six proof replacements reconstruct the baseline exactly.
+Module replay records 576 plus Solution. Solution hash 96a0b391d263f2a908cda16753234ef676aa9bf4d761f038221bb7195b1eca29
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+All nine package revisions, trees, tracked files and license digests checked.
+Acyclic 620-module project graph. Challenge is separate.
+All 3105 previous object files matched. Reusing only the project dependencies.
+built Challenge
+built Solution
+All ten newly generated Challenge and Solution files are byte-identical to the checked ones.
+Challenge raw comparison transcript identical.
+Solution raw comparison transcript identical.
+Direct passed and output matched.
+SharedNames passed and output matched.
+Closure passed and output matched.
+PASS. Isolated build and live checks. No independent export checker rerun.

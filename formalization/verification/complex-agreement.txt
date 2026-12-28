@@ -1,0 +1,126 @@
+def SmalePugh.Support.ComplexAgreement : Prop :=
+∀ (p : Pair),
+  And
+    (∃ ρ,
+      And (@LT.lt Real Real.instLT (@OfNat.ofNat Real (nat_lit 0) (@Zero.toOfNat0 Real Real.instZero)) ρ)
+        (Extension p ρ))
+    (And
+      (∀ (r : Real),
+        And
+          (Iff
+            (@Membership.mem Complex (Set Complex) (@instMembership Complex)
+              (@domain Complex Complex.instRCLike p
+                (@Neg.neg Real Real.instNeg (@OfNat.ofNat Real (nat_lit 1) (@One.toOfNat1 Real Real.instOne))))
+              ↑r)
+            (@Membership.mem Real (Set Real) (@instMembership Real) (realDomain p) r))
+          (@Membership.mem Real (Set Real) (@instMembership Real) (realDomain p) r →
+            ∀ (t : Real),
+              @Membership.mem Real (Set Real) (@instMembership Real)
+                  (@Icc Real Real.instPreorder
+                    (@Neg.neg Real Real.instNeg (@OfNat.ofNat Real (nat_lit 1) (@One.toOfNat1 Real Real.instOne)))
+                    (@OfNat.ofNat Real (nat_lit 1) (@One.toOfNat1 Real Real.instOne)))
+                  t →
+                @Eq Complex
+                  (@path Complex Complex.instRCLike p
+                    (@Neg.neg Real Real.instNeg (@OfNat.ofNat Real (nat_lit 1) (@One.toOfNat1 Real Real.instOne))) (↑r)
+                    t)
+                  (@path Complex Complex.instRCLike p
+                    (@Neg.neg Real Real.instNeg (@OfNat.ofNat Real (nat_lit 1) (@One.toOfNat1 Real Real.instOne))) (↑r)
+                    t)))
+      (And
+        (∀ (z : Complex),
+          @Membership.mem Complex (Set Complex) (@instMembership Complex)
+              (@domain Complex Complex.instRCLike p
+                (@Neg.neg Real Real.instNeg (@OfNat.ofNat Real (nat_lit 1) (@One.toOfNat1 Real Real.instOne))))
+              z →
+            And
+              (@Membership.mem Complex (Set Complex) (@instMembership Complex)
+                (@domain Complex Complex.instRCLike p
+                  (@Neg.neg Real Real.instNeg (@OfNat.ofNat Real (nat_lit 1) (@One.toOfNat1 Real Real.instOne))))
+                (@star Complex
+                  (@InvolutiveStar.toStar Complex
+                    (@StarAddMonoid.toInvolutiveStar Complex
+                      (@AddCommMonoid.toAddMonoid Complex
+                        (@NonUnitalNonAssocSemiring.toAddCommMonoid Complex
+                          (@NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring Complex
+                            (@NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing Complex
+                              (@NonUnitalCommRing.toNonUnitalNonAssocCommRing Complex Complex.instNonUnitalCommRing)))))
+                      (@StarRing.toStarAddMonoid Complex
+                        (@NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring Complex
+                          (@NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing Complex
+                            (@NonUnitalCommRing.toNonUnitalNonAssocCommRing Complex Complex.instNonUnitalCommRing)))
+                        Complex.instStarRing)))
+                  z))
+              (And
+                (@Eq Complex
+                  (DC p
+                    (@star Complex
+                      (@InvolutiveStar.toStar Complex
+                        (@StarAddMonoid.toInvolutiveStar Complex
+                          (@AddCommMonoid.toAddMonoid Complex
+                            (@NonUnitalNonAssocSemiring.toAddCommMonoid Complex
+                              (@NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring Complex
+                                (@NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing Complex
+                                  (@NonUnitalCommRing.toNonUnitalNonAssocCommRing Complex
+                                    Complex.instNonUnitalCommRing)))))
+                          (@StarRing.toStarAddMonoid Complex
+                            (@NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring Complex
+                              (@NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing Complex
+                                (@NonUnitalCommRing.toNonUnitalNonAssocCommRing Complex Complex.instNonUnitalCommRing)))
+                            Complex.instStarRing)))
+                      z))
+                  (@star Complex
+                    (@InvolutiveStar.toStar Complex
+                      (@StarAddMonoid.toInvolutiveStar Complex
+                        (@AddCommMonoid.toAddMonoid Complex
+                          (@NonUnitalNonAssocSemiring.toAddCommMonoid Complex
+                            (@NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring Complex
+                              (@NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing Complex
+                                (@NonUnitalCommRing.toNonUnitalNonAssocCommRing Complex
+                                  Complex.instNonUnitalCommRing)))))
+                        (@StarRing.toStarAddMonoid Complex
+                          (@NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring Complex
+                            (@NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing Complex
+                              (@NonUnitalCommRing.toNonUnitalNonAssocCommRing Complex Complex.instNonUnitalCommRing)))
+                          Complex.instStarRing)))
+                    (DC p z)))
+                (@Eq ENat
+                  (@analyticOrderAt Complex Complex
+                    (@DenselyNormedField.toNontriviallyNormedField Complex Complex.instDenselyNormedField)
+                    Complex.instNormedAddCommGroup
+                    (@InnerProductSpace.toNormedSpace Complex Complex Complex.instRCLike
+                      (@NormedAddCommGroup.toSeminormedAddCommGroup Complex Complex.instNormedAddCommGroup)
+                      (@RCLike.innerProductSpace Complex Complex.instRCLike))
+                    (DC p)
+                    (@star Complex
+                      (@InvolutiveStar.toStar Complex
+                        (@StarAddMonoid.toInvolutiveStar Complex
+                          (@AddCommMonoid.toAddMonoid Complex
+                            (@NonUnitalNonAssocSemiring.toAddCommMonoid Complex
+                              (@NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring Complex
+                                (@NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing Complex
+                                  (@NonUnitalCommRing.toNonUnitalNonAssocCommRing Complex
+                                    Complex.instNonUnitalCommRing)))))
+                          (@StarRing.toStarAddMonoid Complex
+                            (@NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring Complex
+                              (@NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing Complex
+                                (@NonUnitalCommRing.toNonUnitalNonAssocCommRing Complex Complex.instNonUnitalCommRing)))
+                            Complex.instStarRing)))
+                      z))
+                  (@analyticOrderAt Complex Complex
+                    (@DenselyNormedField.toNontriviallyNormedField Complex Complex.instDenselyNormedField)
+                    Complex.instNormedAddCommGroup
+                    (@InnerProductSpace.toNormedSpace Complex Complex Complex.instRCLike
+                      (@NormedAddCommGroup.toSeminormedAddCommGroup Complex Complex.instNormedAddCommGroup)
+                      (@RCLike.innerProductSpace Complex Complex.instRCLike))
+                    (DC p) z))))
+        (∀ (ρ : Real),
+          @LT.lt Real Real.instLT (@OfNat.ofNat Real (nat_lit 0) (@Zero.toOfNat0 Real Real.instZero)) ρ →
+            Extension p ρ →
+              @Eq ENat (@zeros Complex Complex.instRCLike (DC p) (joined p ρ))
+                (@HAdd.hAdd ENat ENat ENat (@instHAdd ENat instAddENat)
+                  (@zeros Complex Complex.instRCLike (DC p) (disc ρ))
+                  (@zeros Real Real.instRCLike (D p)
+                    (@ofPred Real fun r =>
+                      And (@Membership.mem Real (Set Real) (@instMembership Real) (realDomain p) r)
+                        (@LT.lt Real Real.instLT ρ (@abs Real Real.lattice Real.instAddGroup r))))))))

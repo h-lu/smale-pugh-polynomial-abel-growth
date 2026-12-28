@@ -1,0 +1,14 @@
+run leanexport 8298d4412a1f8986b5dbfd1d9925211778d8d320fc47b72040c8fdfdd5b603d5 Solution -- SmalePugh.theorem13 propext Quot.sound Classical.choice Quot Quot.mk Quot.lift Quot.ind String Char String.mk String.ofList Char.ofNat Nat Nat.add Nat.mul Nat.sub Nat.pow Nat.div Nat.mod Nat.gcd Nat.ble Nat.beq Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight List eagerReduce optParam autoParam semiOutParam outParam
+leanexport 0 21.17 sec
+export 345367914 66d41a4f879b94b701baeb7f8af7fcd8dcf8842ee29580966e02b8edd5b7196c
+SmalePugh.theorem13 type 6048525 proof 6048526
+38099 theorems ['Classical.choice', 'Quot.sound', 'propext'] no placeholders
+run leanchecker 2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798 --from-export <local-export>/export.ndjson
+Lean default kernel accepts the solution
+leanchecker 0 94.18 sec
+run con-ron 4e5616d94374cae37324dad2594f6230c2bb2297240249fc78ff508f3bc5acef --verified --jobs=1 <local-export>/export.ndjson
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 49088 declarations (--verified)
+con-ron 0 94.86 sec
+run nanoda_bin 8241c5e6baa29490aa118d382f97961b208ae730fdb96545c2abed74c9ece5a8 <local-export>/nanoda.json
+nanoda_bin 0 62.57 sec

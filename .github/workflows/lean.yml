@@ -1,0 +1,44 @@
+name: Lean formal verification
+on:
+  push:
+    branches: [main]
+    paths: ['formalization/**', '.github/workflows/lean.yml', 'README.md', 'LICENSE', 'PAPER-LICENSE', 'LICENSE-SCOPE.md']
+  pull_request:
+    paths: ['formalization/**', '.github/workflows/lean.yml', 'README.md', 'LICENSE', 'PAPER-LICENSE', 'LICENSE-SCOPE.md']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  comparator:
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        include:
+          - config: formalization/comparators/theorem11.json
+            metadata: formalization/metadata/theorem11/formalization.yaml
+            request: sp0020261228
+          - config: formalization/comparators/corollary12.json
+            metadata: formalization/metadata/corollary12/formalization.yaml
+            request: sp0120261228
+          - config: formalization/comparators/theorem13.json
+            metadata: formalization/metadata/theorem13/formalization.yaml
+            request: sp0220261228
+          - config: formalization/comparators/theorem14.json
+            metadata: formalization/metadata/theorem14/formalization.yaml
+            request: sp0320261228
+          - config: formalization/comparators/theorem15.json
+            metadata: formalization/metadata/theorem15/formalization.yaml
+            request: sp0420261228
+          - config: formalization/comparators/theorem16.json
+            metadata: formalization/metadata/theorem16/formalization.yaml
+            request: sp0520261228
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+      request_id: ${{ matrix.request }}
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: ${{ format('{{"project_path":"formalization","comparator_config_path":"{0}","formalization_metadata_path":"{1}","authorization_relationship":"I am a responsible author or maintainer"}}', matrix.config, matrix.metadata) }}

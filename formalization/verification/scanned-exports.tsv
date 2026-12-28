@@ -1,0 +1,7 @@
+name	bytes	theorems	project_theorems	type_id	proof_id	axioms
+SmalePugh.theorem11	351665412	38352	1096	6162596	6162607	Classical.choice,Quot.sound,propext
+SmalePugh.corollary12	294104582	34127	220	5115831	5115919	Classical.choice,Quot.sound,propext
+SmalePugh.theorem13	345367914	38099	1574	6048525	6048526	Classical.choice,Quot.sound,propext
+SmalePugh.theorem14	355384850	39064	1704	6228556	6228557	Classical.choice,Quot.sound,propext
+SmalePugh.theorem15	424262960	41729	1616	7532470	7532495	Classical.choice,Quot.sound,propext
+SmalePugh.theorem16	445999651	41977	1945	7968130	7968781	Classical.choice,Quot.sound,propext

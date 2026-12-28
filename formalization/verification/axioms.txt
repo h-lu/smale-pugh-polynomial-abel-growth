@@ -1,0 +1,12 @@
+'SmalePugh.theorem11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmalePugh.corollary12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmalePugh.theorem13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmalePugh.theorem14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmalePugh.theorem15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmalePugh.theorem16' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmalePugh.Proof.Fusion.short_formula : SmalePugh.Support.Growth.Many
+'SmalePugh.Proof.Fusion.short_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmalePugh.Proof.path_compatibility (p : SmalePugh.Pair) (a r : ℝ) (hr : r ∈ SmalePugh.domain p a) {t : ℝ}
+  (ht : t ∈ Set.uIcc a 1) : SmalePugh.path p a (↑r) t = ↑(SmalePugh.path p a r t)
+'SmalePugh.Proof.path_compatibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmalePugh.Proof.actual_extension' depends on axioms: [propext, Classical.choice, Quot.sound]

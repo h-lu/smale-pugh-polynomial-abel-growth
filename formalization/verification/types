@@ -1,0 +1,9 @@
+Challenge 4473 modules 72 paired declarations
+Solution 5228 modules 72 paired declarations
+SmalePugh.theorem11 raw exact 88c2638d583314ab6691c318ba675be7095020cc58d698b655649b4f65e4a212 ['Classical.choice', 'Quot.sound', 'propext']
+SmalePugh.corollary12 raw exact 6a8515205868176fd6800b3d0985f7e73418a6409aa1579ab38231c6d3d15ddf ['Classical.choice', 'Quot.sound', 'propext']
+SmalePugh.theorem13 raw exact bafad651943e58500446f4e872c9b93dfddeff7cbb0cae7b65893dd365582a1f ['Classical.choice', 'Quot.sound', 'propext']
+SmalePugh.theorem14 raw exact b3fc3da45f20cb7fd4dda7984768e9f49cc7c73fc99384287533264fbec53d75 ['Classical.choice', 'Quot.sound', 'propext']
+SmalePugh.theorem15 raw exact 2aab15a409f71da3906aa77aa53f80c17579137645b929cdb59d5aa48ddb7f9f ['Classical.choice', 'Quot.sound', 'propext']
+SmalePugh.theorem16 raw exact 3734b9c2d2daecb207713de649da127fa373ea9e28a9c62ca795b748b407f50c ['Classical.choice', 'Quot.sound', 'propext']
+passed. closed 6 of 6

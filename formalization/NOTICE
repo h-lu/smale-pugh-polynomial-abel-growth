@@ -1,0 +1,8 @@
+Copyright 2026 Haibo Lu, Shanghai Institute of Technology.
+Original Lean software licensed under Apache-2.0. Developed with OpenAI Codex assistance.
+
+Mathematical source: Haibo Lu, Bounds and growth for closed solutions of polynomial Abel equations, 43 pages, revision 53dcf3bc4f40ef52f41d8606d11fa5ff60eeab19.
+https://doi.org/10.5281/zenodo.25700145
+The paper and 5-page supplement retain CC BY 4.0; they are unchanged.
+
+The project depends on Lean 4.36.0 and Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. Their and their transitive dependencies' original licenses (including Apache-2.0 and Cli MIT) remain unchanged; external dependency source is not redistributed. OpenAI Math and Gerko's geometric orbit interfaces and formula construction were screened for reusable mathematical statements. No upstream repository source or external planar uniform-finiteness proof is incorporated; the latter remains an explicit assumption in Corollary 1.2. See the paper for original mathematical references.

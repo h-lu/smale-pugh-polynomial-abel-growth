@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "SmalePugh.theorem11",
+    "SmalePugh.corollary12",
+    "SmalePugh.theorem13",
+    "SmalePugh.theorem14",
+    "SmalePugh.theorem15",
+    "SmalePugh.theorem16"
+  ],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

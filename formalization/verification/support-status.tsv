@@ -1,0 +1,199 @@
+name	role	related	lean	source	credit	theorem	module	witness_reached_from
+SmalePugh.Support.PathUniqueness	B	1.1-1.6	SmalePugh/Support/Core.lean:51-53	paper/introduction.tex:1-22	direct	SmalePugh.Proof.pathUniqueness	SmalePugh.Proof.Path	theorem11,corollary12,theorem13,theorem14,theorem15,theorem16
+SmalePugh.Support.AnalyticFlow	B	1.1-1.6	SmalePugh/Support/Core.lean:56-69	paper/introduction.tex:1-22	direct	SmalePugh.Proof.analyticFlow	SmalePugh.Proof.Flow	-
+SmalePugh.Support.RealOrder	B	1.1-1.6	SmalePugh/Support/Core.lean:72-78	paper/introduction.tex:1-22	direct	SmalePugh.Proof.realOrder	SmalePugh.Proof.Domain	-
+SmalePugh.Support.BoundaryEscape	E	1.1-1.6	SmalePugh/Support/Core.lean:81-83	paper/introduction.tex:1-22	direct	SmalePugh.Proof.boundaryEscape	SmalePugh.Proof.Domain	-
+SmalePugh.Support.IdentityDichotomy	B	1.1-1.6	SmalePugh/Support/Core.lean:87-94	paper/introduction.tex:1-22	direct	SmalePugh.Proof.identityDichotomy	SmalePugh.Proof.Isolation	-
+SmalePugh.Support.ParameterDependence	B	1.1-1.6	SmalePugh/Support/Core.lean:135-141	paper/introduction.tex:1-22	direct	SmalePugh.Proof.parameterDependence	SmalePugh.Proof.Parameters	-
+SmalePugh.Support.Deflation	B	1.1-1.6	SmalePugh/Support/Core.lean:97-103	paper/introduction.tex:164-199	direct	SmalePugh.Proof.deflation	SmalePugh.Proof.Deflation	-
+SmalePugh.Support.ComplexAgreement	B	1.1-1.6	SmalePugh/Support/Core.lean:106-116	paper/introduction.tex:164-199	excluded (real/complex coercion, see report)	-	-	-
+SmalePugh.Support.SimpleReturn	B	1.1-1.6	SmalePugh/Support/Core.lean:119-122	paper/introduction.tex:164-199	direct	SmalePugh.Proof.simpleReturn	SmalePugh.Proof.Deflation	-
+SmalePugh.Support.Reflection	B	1.1-1.6	SmalePugh/Support/Core.lean:179-181	paper/introduction.tex:164-199	direct	SmalePugh.Proof.reflection	SmalePugh.Proof.StateCounts	-
+SmalePugh.Support.StateChange	B	1.1-1.6	SmalePugh/Support/Core.lean:163-176	paper/introduction.tex:133-155	direct	SmalePugh.Proof.stateChange	SmalePugh.Proof.StateCounts	-
+SmalePugh.Support.AffineTime	B	1.1-1.6	SmalePugh/Support/Core.lean:148-156	PROOF-MAP.md:3-7, introduction.tex:3-8/174-186	direct	SmalePugh.Proof.affineTime	SmalePugh.Proof.PullTime	-
+SmalePugh.Support.Flow.AbelTubes	E	1.1,1.2	SmalePugh/Support/Flows.lean:20-28	paper/introduction.tex:1-40	direct	SmalePugh.Proof.abelTubes	SmalePugh.Proof.AbelTubes	theorem15,theorem16
+SmalePugh.Support.Flow.PlanarTubes	E	1.1,1.2	SmalePugh/Support/Flows.lean:34-41	paper/introduction.tex:1-40	direct	SmalePugh.Proof.planarTubes	SmalePugh.Proof.PlanarTubes	-
+SmalePugh.Support.Flow.PeriodicImages	B	1.1,1.2	SmalePugh/Support/Flows.lean:45-51	paper/introduction.tex:1-40	direct	SmalePugh.Proof.periodicImages	SmalePugh.Proof.LeastPeriod	-
+SmalePugh.Support.Flow.ChangeClock	B	1.1,1.2	SmalePugh/Support/Flows.lean:55-62	paper/suspension.tex:37-208	direct	SmalePugh.Proof.changeClock	SmalePugh.Proof.Clock	-
+SmalePugh.Support.Planar.SimultaneousCrossings	B	1.1,1.2	SmalePugh/Support/Planar.lean:31-38	paper/suspension.tex:7-36	direct	SmalePugh.Proof.simultaneousCrossings	SmalePugh.Proof.Crossings	-
+SmalePugh.Support.Planar.ReciprocalLaw	B	1.1,1.2	SmalePugh/Support/Planar.lean:51-56	paper/suspension.tex:37-138	direct	SmalePugh.Proof.reciprocalLaw	SmalePugh.Proof.Reciprocal	theorem11
+SmalePugh.Support.Planar.Prepare	B	1.1,1.2	SmalePugh/Support/Planar.lean:59-67	paper/suspension.tex:37-138	direct	SmalePugh.Proof.prepare	SmalePugh.Proof.Preparation	theorem11
+SmalePugh.Support.Planar.IsolateCircuits	B	1.1,1.2	SmalePugh/Support/Planar.lean:96-99	paper/suspension.tex:289-330	direct	SmalePugh.Proof.isolateCircuits	SmalePugh.Proof.Circuits	theorem11
+SmalePugh.Support.Planar.FiniteLifts	B	1.1,1.2	SmalePugh/Support/Planar.lean:106-111	paper/suspension.tex:289-330, compression.tex:213-250	direct	SmalePugh.Proof.Compress.finiteLifts	SmalePugh.Proof.CompressedCircuit	-
+SmalePugh.Support.Planar.RecoverCounts	B	1.1,1.2	SmalePugh/Support/Planar.lean:115-118	paper/suspension.tex:289-330, introduction.tex:25-56	direct	SmalePugh.Proof.recoverCounts	SmalePugh.Proof.Counts	theorem11
+SmalePugh.Support.Planar.UniformityReading	B	1.1,1.2	SmalePugh/Support/Planar.lean:126-128	paper/introduction.tex:58-81	direct	SmalePugh.Proof.uniformityReading	SmalePugh.Proof.Counts	-
+SmalePugh.Support.Planar.Attainment	B	1.1,1.2	SmalePugh/Support/Planar.lean:121-123	paper/introduction.tex:58-81	direct	SmalePugh.Proof.attainment	SmalePugh.Proof.Counts	corollary12
+SmalePugh.Support.Lens.PolynomialLift	B	1.1	SmalePugh/Support/Lens.lean:73-77	paper/suspension.tex:37-144	direct	SmalePugh.Proof.Lens.polynomialLift	SmalePugh.Proof.LensPolynomial	theorem11
+SmalePugh.Support.Lens.ChooseHeight	B	1.1	SmalePugh/Support/Lens.lean:88-93	paper/suspension.tex:37-144	direct	SmalePugh.Proof.Lens.chooseHeight	SmalePugh.Proof.LensHeight	theorem11
+SmalePugh.Support.Lens.BoundedLift	B	1.1	SmalePugh/Support/Lens.lean:97-103	paper/suspension.tex:37-144	direct	SmalePugh.Proof.Lens.boundedLift	SmalePugh.Proof.BoundedLift	-
+SmalePugh.Support.Lens.TurnVariation	B	1.1	SmalePugh/Support/Lens.lean:106-115	paper/suspension.tex:139-208	no direct witness counted	-	-	-
+SmalePugh.Support.Lens.AreaInjective	B	1.1	SmalePugh/Support/Lens.lean:123-125	paper/suspension.tex:209-288	direct	SmalePugh.Proof.Lens.areaInjective	SmalePugh.Proof.AreaInjective	theorem11
+SmalePugh.Support.Lens.OvalVariation	B	1.1	SmalePugh/Support/Lens.lean:135-142	paper/suspension.tex:209-288	direct	SmalePugh.Proof.Lens.ovalVariation	SmalePugh.Proof.OvalVariation	theorem11
+SmalePugh.Support.Lens.FreeOvals	B	1.1	SmalePugh/Support/Lens.lean:157-164	paper/suspension.tex:209-288	direct	SmalePugh.Proof.Lens.freeOvals	SmalePugh.Proof.FreeOvals	theorem11
+SmalePugh.Support.Lens.ExtraOvals	B	1.1	SmalePugh/Support/Lens.lean:168-176	paper/suspension.tex:209-288	direct	SmalePugh.Proof.Lens.extraOvals	SmalePugh.Proof.ExtraOvals	theorem11
+SmalePugh.Support.Compression.FactorBrackets	B	1.1	SmalePugh/Support/Compression.lean:35-43	paper/compression.tex:1-41	direct	SmalePugh.Proof.Compress.factorBrackets	SmalePugh.Proof.Factors	theorem11
+SmalePugh.Support.Compression.GraphApproximation	B	1.1	SmalePugh/Support/Compression.lean:60-63	paper/compression.tex:42-71	direct	SmalePugh.Proof.Compress.graphApproximation	SmalePugh.Proof.GraphApproximation	-
+SmalePugh.Support.Compression.ClearingDegree	B	1.1	SmalePugh/Support/Compression.lean:86-89	paper/compression.tex:72-146	direct	SmalePugh.Proof.Compress.clearingDegree	SmalePugh.Proof.Clearing	theorem11
+SmalePugh.Support.Compression.BothLegs	B	1.1	SmalePugh/Support/Compression.lean:136-147	paper/compression.tex:72-146	direct	SmalePugh.Proof.Compress.bothLegs	SmalePugh.Proof.BothLegs	-
+SmalePugh.Support.Compression.TurnLimits	B	1.1	SmalePugh/Support/Compression.lean:108-114	paper/compression.tex:147-212	direct	SmalePugh.Proof.Compress.turnLimits	SmalePugh.Proof.TurnLimits	theorem11
+SmalePugh.Support.Compression.CompressedCircuit	B	1.1	SmalePugh/Support/Compression.lean:151-161	paper/compression.tex:213-250	direct	SmalePugh.Proof.Compress.compressedCircuit	SmalePugh.Proof.CompressedCircuit	theorem11
+SmalePugh.Support.Compression.Threshold	B	1.1	SmalePugh/Support/Compression.lean:164-167	paper/compression.tex:213-250	direct	SmalePugh.Proof.degreeThreshold	SmalePugh.Proof.Counts	theorem11
+SmalePugh.Support.Growth.ReciprocalTests	B	1.3	SmalePugh/Support/Signs.lean:30-38	paper/growth.tex:9-45	no direct witness counted	-	-	-
+SmalePugh.Support.Growth.OneSign	B	1.3	SmalePugh/Support/Signs.lean:41-49	paper/growth.tex:9-45	no direct witness counted	-	-	-
+SmalePugh.Support.Growth.OddCoefficient	X	1.3	SmalePugh/Support/Signs.lean:60-69	paper/growth.tex:543-603	no direct witness counted	-	-	-
+SmalePugh.Support.Growth.Many	X	1.3,1.4	SmalePugh/Support/Formula.lean:45-47	paper/growth.tex:181-220, sp.tex:426-429/471-486/506-513 (external)	direct	SmalePugh.Proof.Fusion.short_formula	SmalePugh.Proof.ShortFormula	theorem13,theorem14
+SmalePugh.Support.Growth.GaussianRoots	B	1.3,1.4	SmalePugh/Support/Formula.lean:50-55	paper/growth.tex:181-220	direct	SmalePugh.Proof.Fusion.roots_gaussian	SmalePugh.Proof.GaussianRoots	-
+SmalePugh.Support.Growth.DegreeConversion	B	1.3,1.4	SmalePugh/Support/Formula.lean:63-67	paper/growth.tex:270-338, growth.tex:534-541, passages.tex:319-329	direct	SmalePugh.Proof.Fusion.degree_conversion	SmalePugh.Proof.LengthConversion	theorem13,theorem14
+SmalePugh.Support.Growth.Thresholds	B	1.3,1.4	SmalePugh/Support/Formula.lean:70-75	paper/introduction.tex:106-155	no direct witness counted	-	-	-
+SmalePugh.Support.Growth.ElementaryLaw	B	1.3	SmalePugh/Support/Words.lean:48-57	paper/growth.tex:46-122	no direct witness counted	-	-	-
+SmalePugh.Support.Growth.ElementaryPowers	B	1.3	SmalePugh/Support/Words.lean:80-84	paper/growth.tex:181-338	direct	SmalePugh.Proof.Kinetics.elementary_powers	SmalePugh.Proof.ElementaryPowers	theorem13,theorem14
+SmalePugh.Support.Growth.WordOperations	B	1.3	SmalePugh/Support/Words.lean:89-94	paper/growth.tex:181-338	direct	SmalePugh.Proof.Fusion.word_operations	SmalePugh.Proof.WordOperations	-
+SmalePugh.Support.Growth.EncodeFormula	B	1.3	SmalePugh/Support/Words.lean:97-106	paper/growth.tex:181-338	direct	SmalePugh.Proof.Kinetics.encode_formula	SmalePugh.Proof.ElementaryPowers	-
+SmalePugh.Support.Growth.ShortWords	B	1.3	SmalePugh/Support/Words.lean:109-114	paper/growth.tex:181-338	no direct witness counted	-	-	-
+SmalePugh.Support.Growth.Persist	B	1.3	SmalePugh/Support/Words.lean:117-123	paper/growth.tex:181-338	no direct witness counted	-	-	-
+SmalePugh.Support.Growth.LayoutExists	B	1.3	SmalePugh/Support/Shooting.lean:35-36	paper/growth.tex:46-130	direct	SmalePugh.Proof.Nodes.layout_exists	SmalePugh.Proof.SignLayout	theorem13
+SmalePugh.Support.Growth.SingleLaw	B	1.3	SmalePugh/Support/Shooting.lean:120-128	paper/growth.tex:46-130, growth.tex:46-65	direct	SmalePugh.Proof.Generic.single_law	SmalePugh.Proof.SingleLaw	-
+SmalePugh.Support.Growth.Matches	B	1.3	SmalePugh/Support/Shooting.lean:95-105	paper/growth.tex:339-542	no direct witness counted	-	-	-
+SmalePugh.Support.Growth.Simultaneous	B	1.3	SmalePugh/Support/Shooting.lean:168-173	paper/growth.tex:339-542, negative.tex:1-260	no direct witness counted	-	-	-
+SmalePugh.Support.Growth.TwoShots	B	1.3	SmalePugh/Support/Nodes.lean:65-78	paper/growth.tex:123-180	no direct witness counted	-	-	-
+SmalePugh.Support.Growth.FirstConstruction	B	1.3	SmalePugh/Support/Nodes.lean:115-128	paper/growth.tex:339-542	no direct witness counted	-	-	-
+SmalePugh.Support.Growth.Negative.WidthLaws	B	1.3	SmalePugh/Support/Reference.lean:24-27	paper/negative.tex:1-91	no direct witness counted	-	-	-
+SmalePugh.Support.Growth.Negative.PositiveProfiles	B	1.3	SmalePugh/Support/Reference.lean:72-76	paper/negative.tex:1-91	no direct witness counted	-	-	-
+SmalePugh.Support.Growth.Negative.MassSupply	B	1.3	SmalePugh/Support/Reference.lean:79-82	paper/negative.tex:1-91	no direct witness counted	-	-	-
+SmalePugh.Support.Growth.Negative.ReferenceEstimates	B	1.3	SmalePugh/Support/Reference.lean:126-131	paper/negative.tex:92-200	no direct witness counted	-	-	-
+SmalePugh.Support.Growth.Negative.LimitDerivative	B	1.3	SmalePugh/Support/Matching.lean:68-71	paper/negative.tex:201-260, PROOF-MAP.md:46	no direct witness counted	-	-	-
+SmalePugh.Support.Growth.Negative.CutConvergence	B	1.3	SmalePugh/Support/Matching.lean:75-80	paper/negative.tex:201-260	no direct witness counted	-	-	-
+SmalePugh.Support.Growth.Negative.BrouwerStep	B	1.3	SmalePugh/Support/Matching.lean:83-89	paper/negative.tex:201-260	direct	SmalePugh.Proof.Cube.brouwer_step	SmalePugh.Proof.CubeResidual	-
+SmalePugh.Support.Growth.Negative.Gluing	B	1.3	SmalePugh/Support/Matching.lean:92-96	paper/negative.tex:201-260	no direct witness counted	-	-	-
+SmalePugh.Support.Growth.Negative.SecondConstruction	B	1.3	SmalePugh/Support/Matching.lean:111-124	paper/negative.tex:201-260, growth.tex:489-515	no direct witness counted	-	-	-
+SmalePugh.Support.Growth.ExtraGraph	B	1.3	SmalePugh/Support/Growth.lean:26-39	paper/growth.tex:339-542	direct	SmalePugh.Proof.Generic.extra_graph	SmalePugh.Proof.ExtraGraph	-
+SmalePugh.Support.Growth.AtLength	B	1.3	SmalePugh/Support/Growth.lean:43-52	paper/growth.tex:339-542	no direct witness counted	-	-	-
+SmalePugh.Support.Moments.RadicalVariation	B	1.4,1.5	SmalePugh/Support/Moments.lean:45-54	paper/moments.tex:1-53	no direct witness counted	-	-	-
+SmalePugh.Support.Moments.Splitting	B	1.4,1.5	SmalePugh/Support/Moments.lean:77-83	paper/moments.tex:1-53	no direct witness counted	-	-	-
+SmalePugh.Support.Moments.BetaRank	B	1.4,1.5	SmalePugh/Support/Moments.lean:92-98	paper/moments.tex:54-103	no direct witness counted	-	-	-
+SmalePugh.Support.Moments.VariationRange	B	1.4,1.5	SmalePugh/Support/Moments.lean:101-103	paper/moments.tex:54-103	no direct witness counted	-	-	-
+SmalePugh.Support.Moments.LinearBound	X	1.4,1.5	SmalePugh/Support/Moments.lean:111-116	paper/moments.tex:54-103	no direct witness counted	-	-	-
+SmalePugh.Support.Moments.AsymptoticBound	X	1.4,1.5	SmalePugh/Support/Moments.lean:119-121	paper/moments.tex:54-103	no direct witness counted	-	-	-
+SmalePugh.Support.Moments.CubicRank	B	1.4,1.5	SmalePugh/Support/Moments.lean:132-137	paper/moments.tex:104-131	no direct witness counted	-	-	-
+SmalePugh.Support.Moments.TableChecks	B	1.5	SmalePugh/Support/Seeds.lean:108-114	paper/moments.tex:132-215, seeds.tex:1-9	no direct witness counted	-	-	-
+SmalePugh.Support.Moments.Contraction	B	1.5	SmalePugh/Support/Seeds.lean:117-127	paper/moments.tex:132-215	no direct witness counted	-	-	-
+SmalePugh.Support.Moments.SeedRank	B	1.5	SmalePugh/Support/Seeds.lean:133-137	paper/moments.tex:132-215	no direct witness counted	-	-	-
+SmalePugh.Support.Saddles.FirstIntegral	B	1.4	SmalePugh/Support/Transit.lean:41-47	paper/passages.tex:1-60	no direct witness counted	-	-	-
+SmalePugh.Support.Saddles.Eigenvalues	B	1.4	SmalePugh/Support/Transit.lean:61-66	paper/passages.tex:1-60	no direct witness counted	-	-	-
+SmalePugh.Support.Saddles.Transition	B	1.4	SmalePugh/Support/Transit.lean:136-138	paper/passages.tex:61-157	no direct witness counted	-	-	-
+SmalePugh.Support.Saddles.Slopes	B	1.4	SmalePugh/Support/SaddleChart.lean:27-35	paper/passages.tex:61-157	no direct witness counted	-	-	-
+SmalePugh.Support.Saddles.Straightening	E	1.4	SmalePugh/Support/SaddleChart.lean:53-59	paper/passages.tex:61-157	no direct witness counted	-	-	-
+SmalePugh.Support.Saddles.UniformLocal	E	1.4	SmalePugh/Support/SaddleChart.lean:72-78	paper/passages.tex:61-157	no direct witness counted	-	-	-
+SmalePugh.Support.Saddles.PowerWord	B	1.4	SmalePugh/Support/Instructions.lean:46-54	paper/passages.tex:158-234	no direct witness counted	-	-	-
+SmalePugh.Support.Saddles.ShortInstructions	B	1.4	SmalePugh/Support/Instructions.lean:57-61	paper/passages.tex:158-234	no direct witness counted	-	-	-
+SmalePugh.Support.Saddles.Compensation	B	1.4	SmalePugh/Support/Instructions.lean:68-71	paper/passages.tex:158-234	no direct witness counted	-	-	-
+SmalePugh.Support.Saddles.ThreePositions	B	1.4	SmalePugh/Support/Instructions.lean:93-94	paper/passages.tex:158-234	no direct witness counted	-	-	-
+SmalePugh.Support.Saddles.ListsAtSaddles	B	1.4	SmalePugh/Support/Instructions.lean:97-102	paper/passages.tex:158-234	no direct witness counted	-	-	-
+SmalePugh.Support.Saddles.LapFactor	B	1.4	SmalePugh/Support/Passages.lean:75-79	paper/passages.tex:235-280	no direct witness counted	-	-	-
+SmalePugh.Support.Saddles.Rescaled	B	1.4	SmalePugh/Support/Passages.lean:82-92	paper/passages.tex:235-280	no direct witness counted	-	-	-
+SmalePugh.Support.Saddles.Glue	B	1.4	SmalePugh/Support/Passages.lean:99-104	paper/passages.tex:235-280	no direct witness counted	-	-	-
+SmalePugh.Support.Saddles.Factors	B	1.4	SmalePugh/Support/Passages.lean:107-111	paper/passages.tex:235-280	no direct witness counted	-	-	-
+SmalePugh.Support.Saddles.OffsetDifferential	B	1.4	SmalePugh/Support/Passages.lean:35-44	paper/passages.tex:281-329	no direct witness counted	-	-	-
+SmalePugh.Support.Saddles.GapRank	B	1.4	SmalePugh/Support/Passages.lean:47-53	paper/passages.tex:281-329	no direct witness counted	-	-	-
+SmalePugh.Support.Saddles.Prescribe	B	1.4	SmalePugh/Support/Passages.lean:64-69	paper/passages.tex:281-329	no direct witness counted	-	-	-
+SmalePugh.Support.Saddles.BothEnds	X	1.4	SmalePugh/Support/Passages.lean:117-121	paper/passages.tex:1-35	no direct witness counted	-	-	-
+SmalePugh.Support.Scales.Interpolation	B	1.4	SmalePugh/Support/Variations.lean:62-69	paper/scales.tex:1-73	no direct witness counted	-	-	-
+SmalePugh.Support.Scales.FirstVariations	B	1.4	SmalePugh/Support/Variations.lean:104-112	paper/scales.tex:1-73	no direct witness counted	-	-	-
+SmalePugh.Support.Scales.EndpointRows	B	1.4	SmalePugh/Support/Scales.lean:39-50	paper/scales.tex:74-135	no direct witness counted	-	-	-
+SmalePugh.Support.Scales.ReducedRank	B	1.4	SmalePugh/Support/Scales.lean:59-66	paper/scales.tex:74-135	no direct witness counted	-	-	-
+SmalePugh.Support.Scales.RangeU	B	1.4	SmalePugh/Support/Scales.lean:72-77	paper/scales.tex:74-135	no direct witness counted	-	-	-
+SmalePugh.Support.Scales.ByParts	B	1.4	SmalePugh/Support/Scales.lean:80-90	paper/scales.tex:74-135	no direct witness counted	-	-	-
+SmalePugh.Support.Scales.ClusterRank	B	1.4	SmalePugh/Support/Scales.lean:93-98	paper/scales.tex:74-135	no direct witness counted	-	-	-
+SmalePugh.Support.Scales.SplitWithOffsets	B	1.4	SmalePugh/Support/Scales.lean:102-109	paper/scales.tex:136-181	no direct witness counted	-	-	-
+SmalePugh.Support.Scales.Retain	B	1.4	SmalePugh/Support/Scales.lean:115-126	paper/scales.tex:136-181	no direct witness counted	-	-	-
+SmalePugh.Support.Scales.Coexistence	B	1.4	SmalePugh/Support/Scales.lean:129-139	paper/scales.tex:136-181	no direct witness counted	-	-	-
+SmalePugh.Support.Scales.DegreeBudget	E	1.4	SmalePugh/Support/Scales.lean:142-145	paper/scales.tex:136-181, passages.tex:319-329	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.ChartCoverage	B	1.5,1.6	SmalePugh/Support/Inverse.lean:49-56	paper/local.tex:1-71	direct	SmalePugh.Proof.Cub.chartCoverage	SmalePugh.Proof.ChartCenters	-
+SmalePugh.Support.Cubic.InverseLaw	B	1.5,1.6	SmalePugh/Support/Inverse.lean:78-89	paper/local.tex:1-71	direct	SmalePugh.Proof.Inverse.inverseLaw	SmalePugh.Proof.TaylorIdentity	-
+SmalePugh.Support.Cubic.Division	B	1.5,1.6	SmalePugh/Support/Inverse.lean:110-117	paper/local.tex:1-71	direct	SmalePugh.Proof.Cub.division	SmalePugh.Proof.ChartDivision	-
+SmalePugh.Support.Cubic.Coefficients	B	1.5,1.6	SmalePugh/Support/Radius.lean:26-44	paper/local.tex:72-149	direct	SmalePugh.Proof.Cub.coefficients	SmalePugh.Proof.Coefficients	-
+SmalePugh.Support.Cubic.JetTest	B	1.5,1.6	SmalePugh/Support/Radius.lean:47-50	paper/local.tex:72-149	direct	SmalePugh.Proof.Cub.jetTest	SmalePugh.Proof.JetTest	-
+SmalePugh.Support.Cubic.Centers	B	1.5,1.6	SmalePugh/Support/Radius.lean:53-57	paper/local.tex:72-149, local.tex:53-71	direct	SmalePugh.Proof.Cub.centers	SmalePugh.Proof.Centers	theorem15,theorem16
+SmalePugh.Support.Cubic.OriginOrder	X	1.5,1.6	SmalePugh/Support/Radius.lean:60-65	paper/local.tex:72-149	direct	SmalePugh.Proof.Cub.originOrder	SmalePugh.Proof.OriginOrder	-
+SmalePugh.Support.Cubic.CompactDivision	B	1.5,1.6	SmalePugh/Support/Radius.lean:78-84	paper/local.tex:150-197	direct	SmalePugh.Proof.Cub.compactDivision	SmalePugh.Proof.CompactDivision	theorem15,theorem16
+SmalePugh.Support.Cubic.CommonRadius	B	1.5,1.6	SmalePugh/Support/Radius.lean:101-108	paper/local.tex:150-197	direct	SmalePugh.Proof.Cub.commonRadius	SmalePugh.Proof.CommonRadius	theorem15,theorem16
+SmalePugh.Support.Cubic.AnalyticCounting	B	1.5,1.6	SmalePugh/Support/Multiplicity.lean:21-27	paper/introduction.tex:164-258, local.tex:150-197	direct	SmalePugh.Proof.analyticCounting	SmalePugh.Proof.RootMass	-
+SmalePugh.Support.Cubic.RealCounts	B	1.5,1.6	SmalePugh/Support/Multiplicity.lean:31-38	paper/introduction.tex:164-258	direct	SmalePugh.Proof.realCounts	SmalePugh.Proof.RealMass	theorem16
+SmalePugh.Support.Cubic.Rouche	B	1.5,1.6	SmalePugh/Support/Multiplicity.lean:49-55	paper/local.tex:150-197	direct	SmalePugh.Proof.rouche	SmalePugh.Proof.Rouche	theorem15,theorem16
+SmalePugh.Support.Cubic.StableOrder	B	1.5,1.6	SmalePugh/Support/Multiplicity.lean:58-62	paper/local.tex:150-197	direct	SmalePugh.Proof.stableOrder	SmalePugh.Proof.StableDisc	theorem15,theorem16
+SmalePugh.Support.Cubic.Parity	B	1.5,1.6	SmalePugh/Support/Multiplicity.lean:42-46	paper/neighborhood.tex:72-199	direct	SmalePugh.Proof.parity	SmalePugh.Proof.DiscParity	theorem16
+SmalePugh.Support.Cubic.StableInterval	B	1.5,1.6	SmalePugh/Support/Multiplicity.lean:66-70	paper/neighborhood.tex:72-199, neighborhood.tex:72-199	direct	SmalePugh.Proof.stableInterval	SmalePugh.Proof.IntervalRoots	-
+SmalePugh.Support.Cubic.LevelIdentities	B	1.5,1.6	SmalePugh/Support/Endpoint.lean:39-49	paper/endpoint.tex:1-115	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.FourChanges	B	1.5,1.6	SmalePugh/Support/Endpoint.lean:53-60	paper/endpoint.tex:1-115, endpoint.tex:26-115	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.RadicalNonvanishing	B	1.5,1.6	SmalePugh/Support/Endpoint.lean:63-65	paper/endpoint.tex:1-115	direct	SmalePugh.Proof.Radical.radicalNonvanishing	SmalePugh.Proof.RadicalIntegral	theorem15,theorem16
+SmalePugh.Support.Cubic.Integrated	B	1.5,1.6	SmalePugh/Support/Endpoint.lean:70-75	paper/endpoint.tex:116-162	direct	SmalePugh.Proof.Cub.integrated	SmalePugh.Proof.ReciprocalFlow	theorem15,theorem16
+SmalePugh.Support.Cubic.PolePassage	B	1.5,1.6	SmalePugh/Support/Endpoint.lean:79-90	paper/endpoint.tex:116-162	direct	SmalePugh.Proof.Cub.polePassage	SmalePugh.Proof.PolePassage	theorem15,theorem16
+SmalePugh.Support.Cubic.NoOuter	B	1.5,1.6	SmalePugh/Support/Endpoint.lean:94-100	paper/endpoint.tex:116-162	direct	SmalePugh.Proof.Cub.noOuter	SmalePugh.Proof.NoOuter	theorem15,theorem16
+SmalePugh.Support.Cubic.JointBound	B	1.5,1.6	SmalePugh/Support/Endpoint.lean:104-107	paper/endpoint.tex:116-162	direct	SmalePugh.Proof.Cub.jointBound	SmalePugh.Proof.JointBound	theorem15,theorem16
+SmalePugh.Support.Cubic.Adaptation	B	1.5,1.6	SmalePugh/Support/Weighted.lean:39-46	paper/cluster.tex:26-119	direct	SmalePugh.Proof.Cub.adaptation	SmalePugh.Proof.AdaptMoments	-
+SmalePugh.Support.Cubic.WeightedExpansion	B	1.5,1.6	SmalePugh/Support/Weighted.lean:88-101	paper/cluster.tex:26-119	direct	SmalePugh.Proof.Weight.weightedExpansion	SmalePugh.Proof.WeightedExpansion	-
+SmalePugh.Support.Cubic.Triangular	B	1.5,1.6	SmalePugh/Support/Weighted.lean:107-113	paper/cluster.tex:26-119	direct	SmalePugh.Proof.Weight.triangular	SmalePugh.Proof.Triangular	-
+SmalePugh.Support.Cubic.ClusterCone	X	1.5,1.6	SmalePugh/Support/Cluster.lean:82-88	paper/cluster.tex:1-25, cluster.tex:120-222	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.NewtonRelation	B	1.5,1.6	SmalePugh/Support/Cluster.lean:46-49	paper/cluster.tex:120-222	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.NecessaryScale	B	1.5,1.6	SmalePugh/Support/Cluster.lean:57-70	paper/cluster.tex:120-222	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.SmoothCone	B	1.5,1.6	SmalePugh/Support/Cluster.lean:74-78	paper/cluster.tex:120-222	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.SevenJacobian	B	1.5,1.6	SmalePugh/Support/Cluster.lean:105-109	paper/cluster.tex:223-288	direct	SmalePugh.Proof.Weight.sevenJacobian	SmalePugh.Proof.SevenJacobian	-
+SmalePugh.Support.Cubic.Seven	B	1.5,1.6	SmalePugh/Support/Cluster.lean:112-117	paper/cluster.tex:223-288	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.RealCompletion	B	1.5,1.6	SmalePugh/Support/Fixed.lean:34-35	paper/fixed.tex:1-129	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.Interlacing	B	1.5,1.6	SmalePugh/Support/Fixed.lean:49-51	paper/fixed.tex:1-129, fixed.tex:20-129	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.ForcedDirection	B	1.5,1.6	SmalePugh/Support/Fixed.lean:54-56	paper/fixed.tex:1-129	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.FixedLines	X	1.5,1.6	SmalePugh/Support/Fixed.lean:60-71	paper/fixed.tex:1-129	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.TemplateChecks	B	1.5,1.6	SmalePugh/Support/Octics.lean:83-96	paper/explicit.tex:1-58	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.FixedChecks	B	1.5,1.6	SmalePugh/Support/Octics.lean:103-110	paper/explicit.tex:88-130, fixed.tex:1-129	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.ComplexScale	B	1.5,1.6	SmalePugh/Support/Explicit.lean:39-46	paper/explicit.tex:41-118	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.Bidisc	B	1.5,1.6	SmalePugh/Support/Explicit.lean:53-67	paper/explicit.tex:41-118	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.SmallDisc	B	1.5,1.6	SmalePugh/Support/Explicit.lean:70-78	paper/explicit.tex:41-118, explicit.tex:59-118	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.ExplicitFamilies	B	1.5,1.6	SmalePugh/Support/Explicit.lean:99-111	paper/explicit.tex:41-118, neighborhood.tex:200-207	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.ExteriorMargin	B	1.5,1.6	SmalePugh/Support/Explicit.lean:82-86	paper/explicit.tex:119-162	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.Exterior	B	1.5,1.6	SmalePugh/Support/Explicit.lean:89-95	paper/explicit.tex:119-162	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.Evaluated.IntegerJets	E	1.5,1.6	SmalePugh/Support/Evaluated.lean:34-40	PROOF-MAP.md:80-91	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.Evaluated.Remainder	E	1.5,1.6	SmalePugh/Support/Evaluated.lean:59-64	PROOF-MAP.md:80-91	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.Evaluated.Margins	E	1.5,1.6	SmalePugh/Support/Evaluated.lean:68-81	PROOF-MAP.md:80-91	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.Kernels.Wronskians	B	1.6	SmalePugh/Support/Wronskians.lean:49-54	paper/neighborhood.tex:11-71	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.Kernels.Curvature	B	1.6	SmalePugh/Support/Wronskians.lean:63-69	paper/neighborhood.tex:11-71	direct	SmalePugh.Proof.PF.curvature	SmalePugh.Proof.KernelCurvature	-
+SmalePugh.Support.Cubic.Kernels.Critical	B	1.6	SmalePugh/Support/Wronskians.lean:72-80	paper/neighborhood.tex:11-71	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.Kernels.SeriesChecks	B	1.6	SmalePugh/Support/Series.lean:47-55	paper/wronskians.tex:1-44	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.Kernels.SeriesTails	B	1.6	SmalePugh/Support/Series.lean:58-66	paper/wronskians.tex:1-44	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.Kernels.HighSigns	B	1.6	SmalePugh/Support/Series.lean:68-70	paper/wronskians.tex:1-44	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.Kernels.ResidualChecks	B	1.6	SmalePugh/Support/Residual.lean:76-77	paper/wronskians.tex:45-110	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.Kernels.DifferentialSystem	B	1.6	SmalePugh/Support/Residual.lean:80-91	paper/wronskians.tex:45-110	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.Kernels.AnalyticErrors	B	1.6	SmalePugh/Support/Residual.lean:95-103	paper/wronskians.tex:45-110	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.Kernels.LowSigns	B	1.6	SmalePugh/Support/Residual.lean:105	paper/wronskians.tex:45-110	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.Boundary.BoundaryCharts	B	1.6	SmalePugh/Support/Boundary.lean:70-73	paper/neighborhood.tex:72-199	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.Boundary.ExtractDirection	B	1.6	SmalePugh/Support/Boundary.lean:85-88	paper/neighborhood.tex:72-199	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.Boundary.InnerLimit	B	1.6	SmalePugh/Support/Boundary.lean:97-103	paper/neighborhood.tex:72-199	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.Boundary.OuterLimit	B	1.6	SmalePugh/Support/Boundary.lean:116-122	paper/neighborhood.tex:72-199	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.Boundary.LastValue	B	1.6	SmalePugh/Support/Joint.lean:25-30	paper/neighborhood.tex:72-199, neighborhood.tex:131-199	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.Boundary.CriticalTransfer	B	1.6	SmalePugh/Support/Joint.lean:34-37	paper/neighborhood.tex:72-199	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.Boundary.LastConvergence	B	1.6	SmalePugh/Support/Joint.lean:42-46	paper/neighborhood.tex:72-199	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.Boundary.OrientedEndpoints	B	1.6	SmalePugh/Support/Joint.lean:52-56	paper/neighborhood.tex:72-199	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.Boundary.Combined	B	1.6	SmalePugh/Support/Joint.lean:63-71	paper/neighborhood.tex:72-199	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.Boundary.SequenceAlternative	B	1.6	SmalePugh/Support/Joint.lean:75-80	paper/neighborhood.tex:72-199	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.Boundary.PrescribeFour	E	1.6	SmalePugh/Support/Joint.lean:87-94	paper/neighborhood.tex:200-230	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.Boundary.RationalOutside	E	1.6	SmalePugh/Support/Joint.lean:96-99	paper/neighborhood.tex:200-230, introduction.tex:237-258	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.GlobalFixed	X	1.6	SmalePugh/Support/Directions.lean:32-49	paper/neighborhood.tex:231-339	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.OutsidePlane	B	1.6	SmalePugh/Support/Directions.lean:52-54	paper/neighborhood.tex:231-339	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.FiveRoots	B	1.6	SmalePugh/Support/Directions.lean:74-84	paper/neighborhood.tex:231-339	no direct witness counted	-	-	-
+SmalePugh.Support.Cubic.OtherDirections	B	1.6	SmalePugh/Support/Directions.lean:88-95	paper/neighborhood.tex:231-339, neighborhood.tex:257-339	no direct witness counted	-	-	-
+SmalePugh.Support.Supplement.Four.FiniteMoments	X	Suppl. §1	SmalePugh/Support/FourEach.lean:46-52	paper/nine.tex:1-96	no direct witness counted	-	-	-
+SmalePugh.Support.Supplement.Four.Fourth	X	Suppl. §1	SmalePugh/Support/FourEach.lean:55-62	paper/nine.tex:1-96	no direct witness counted	-	-	-
+SmalePugh.Support.Supplement.Four.FullBranch	X	Suppl. §1	SmalePugh/Support/FourEach.lean:65-72	paper/nine.tex:97-134	no direct witness counted	-	-	-
+SmalePugh.Support.Supplement.Four.Interior	X	Suppl. §1	SmalePugh/Support/FourEach.lean:79-93	paper/nine.tex:97-134	no direct witness counted	-	-	-
+SmalePugh.Support.Supplement.Four.Count	X	Suppl. §1	SmalePugh/Support/FourEach.lean:96-101	paper/nine.tex:97-134	no direct witness counted	-	-	-
+SmalePugh.Support.Supplement.OneSide.Arithmetic	X	Suppl. §2	SmalePugh/Support/OneSide.lean:35-38	paper/oneside.tex:1-46	no direct witness counted	-	-	-
+SmalePugh.Support.Supplement.OneSide.Signs	X	Suppl. §2	SmalePugh/Support/OneSide.lean:41-46	paper/oneside.tex:1-46	no direct witness counted	-	-	-
+SmalePugh.Support.Supplement.OneSide.Conversion	X	Suppl. §2	SmalePugh/Support/OneSide.lean:66-71	paper/oneside.tex:47-100	no direct witness counted	-	-	-
+SmalePugh.Support.Supplement.OneSide.Positive	X	Suppl. §2	SmalePugh/Support/OneSide.lean:74-84	paper/oneside.tex:47-100	no direct witness counted	-	-	-
+SmalePugh.Support.Supplement.OneSide.NearConstant	X	Suppl. §2	SmalePugh/Support/OneSide.lean:87-95	paper/oneside.tex:47-100	no direct witness counted	-	-	-
+SmalePugh.Support.Supplement.OneSide.Kernel	X	Suppl. §2	SmalePugh/Support/OneSide.lean:111-118	paper/oneside.tex:101-145	no direct witness counted	-	-	-
+SmalePugh.Support.Supplement.OneSide.LastBranch	X	Suppl. §2	SmalePugh/Support/OneSide.lean:121-133	paper/oneside.tex:101-145	no direct witness counted	-	-	-
+SmalePugh.Support.Supplement.OneSide.Holomorphic	X	Suppl. §2	SmalePugh/Support/Cover.lean:24-28	paper/oneside.tex:101-145	no direct witness counted	-	-	-
+SmalePugh.Support.Supplement.OneSide.Errors	X	Suppl. §2	SmalePugh/Support/Cover.lean:76-85	paper/oneside.tex:146-210	no direct witness counted	-	-	-
+SmalePugh.Support.Supplement.OneSide.Table	X	Suppl. §2	SmalePugh/Support/Cover.lean:104-108	paper/oneside.tex:146-210	no direct witness counted	-	-	-
+SmalePugh.Support.Supplement.OneSide.Coverage	X	Suppl. §2	SmalePugh/Support/Cover.lean:111-117	paper/oneside.tex:146-210	no direct witness counted	-	-	-
+SmalePugh.Support.Supplement.OneSide.Count	X	Suppl. §2	SmalePugh/Support/Cover.lean:120-125	paper/oneside.tex:146-210	no direct witness counted	-	-	-

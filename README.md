@@ -154,7 +154,7 @@ The exact data contain the 47 rational examples in each of two time coordinates;
 
 Haibo Lu, Shanghai Institute of Technology. The manuscript and supplement include the same AI-use declaration, describing extensive assistance by OpenAI Codex (GPT-6.3 Astra) and the author's responsibility for the manuscript.
 
-The papers, LaTeX and original scholarly figures are available under [CC BY 4.0 International](LICENSE). Reproducibility materials are supplied for inspection and verification.
+The papers, LaTeX and original scholarly figures are available under [CC BY 4.0 International](PAPER-LICENSE). Reproducibility materials are supplied for inspection and verification.
 
 ## Lean formalization
 
@@ -162,6 +162,6 @@ The papers, LaTeX and original scholarly figures are available under [CC BY 4.0 
 
 **All six principal statements in the 43-page manuscript are proved locally in Lean**, with exact frozen types and only the three standard axioms. All six exports passed LeanChecker, Con-Ron and NanoDa. The conditional finiteness corollary retains the explicit planar uniformity assumption (P). The sharp maximum nine in Theorem 1.6 is local in coefficient space, and does not claim the global cubic maximum. The separate arithmetic formula construction used in the growth results is proved internally in Lean.
 
-72 of 198 recorded auxiliary interfaces were individually verified; the remaining 126 are not additional proved results. The verification guide explains the scope and a known unused auxiliary-interface elaboration issue. The official protected comparison workflow is pending. The published 43-page paper and 5-page supplement are unchanged.
+72 of 198 recorded auxiliary interfaces were individually verified; the remaining 126 are not additional proved results. The verification guide explains the scope and a known unused auxiliary-interface elaboration issue. The [official protected comparison workflow](https://github.com/h-lu/smale-pugh-polynomial-abel-growth/actions/runs/52317592276) passed all six configurations at the verified source commit `06a2f20f1bcb9e3dce403fe87eca3f0b1ebe5912`, with zero errors and warnings. Palomar registry listing remains pending. The published 43-page paper and 5-page supplement are unchanged.
 
 Original Lean software is Apache-2.0; the paper retains its original CC BY 4.0 terms and notice in [PAPER-LICENSE](PAPER-LICENSE). See [license scope](LICENSE-SCOPE.md).

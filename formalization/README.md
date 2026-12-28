@@ -17,7 +17,7 @@ All six main statements are proved on their exact independent comparison types, 
 
 [Exact target types](verification/types) · [Axiom audit](verification/axioms.txt) · [Export hashes and checker results](verification/roots.tsv) · [Auxiliary status](verification/support-status.tsv) · [Replay records](verification/replay-logs). Original large exports are preserved privately and not included. Absolute machine-specific paths have been removed from the public logs. The verified Solution's historical comment was corrected; the mathematical source and all proof terms are unchanged.
 
-The official protected workflow is configured for six independent checks. Its result and Palomar registration are pending; local verification is not official certification.
+The [official protected workflow](https://github.com/h-lu/smale-pugh-polynomial-abel-growth/actions/runs/52317592276) passed all six independent checks at the verified source commit `06a2f20f1bcb9e3dce403fe87eca3f0b1ebe5912`; both Con-Ron and NanoDa accepted every group, with zero errors and warnings. Palomar registry listing remains pending.
 
 ## Build
 

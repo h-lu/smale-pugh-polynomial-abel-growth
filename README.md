@@ -1,5 +1,9 @@
 # Bounds and growth for closed solutions of polynomial Abel equations
 
+[![Lean official verification](https://github.com/h-lu/smale-pugh-polynomial-abel-growth/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/h-lu/smale-pugh-polynomial-abel-growth/actions/runs/52317592276)
+
+**Formalization scope:** Theorem 1.1, Corollary 1.2, and Theorems 1.3–1.6: six principal targets passed official verification. Corollary 1.2 is conditional on (P); Theorem 1.6 is a local, not global, cubic maximum. [official run](https://github.com/h-lu/smale-pugh-polynomial-abel-growth/actions/runs/52317592276).
+
 **Haibo Lu · Shanghai Institute of Technology · 28 December 2026**
 
 [Read the paper (43 pages)](smale-pugh.pdf) · [Supplement (5 pages)](supplement.pdf) · [Complete reproducibility package](smale-pugh-complete.zip)
